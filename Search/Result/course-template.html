@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Details</title>
+    <script type="text/javascript" src="../../Resources/jquery-3.1.1.min.js"></script>
+    <link rel="stylesheet" href="../../Resources/courseStyles.css">
+    <script src="course-template.js"></script>
+    <script>
+
+        // JavaScript to handle the form submission and redirect
+        function handleSearch(event) {
+            event.preventDefault(); // Prevent default form submission
+            const query = document.getElementById('course-search').value;
+            const major = document.getElementById('major').value;
+            // Redirect to search/index.html with query parameters
+            window.location.href = `../index.html?query=${encodeURIComponent(query)}&major=${encodeURIComponent(major)}`;
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <div class="headerLeft">
+          <a href = "../../index.html"><img class="headerLogo" src="../../Resources/ClassInsight.jpg" alt="Class InSight Logo"></a>
+        </div>
+        <div class="bookmark"><a class = "bookLink" href = "../bookmarks.html">Bookmarks</a></div>
+        <div>
+          <form class="headerSearch" onsubmit="handleSearch(event)">
+             <input type="text" id="course-search" placeholder="Search for a specific course">
+             <select id="major">
+                 <option value="">All Majors</option>
+                 <option value="CSCI">CSCI</option>
+                 <option value="ITWS">ITWS</option>
+                 <option value="MATH">MATH</option>
+             </select>
+             <button type="submit" class = "headerSearchBtn" id="submission">Search</button>
+             
+             </form>
+            </div>
+         </header>
+
+    <div id="CourseContent">
+        <p>Loading course details...</p>
+    </div>
+    <div id="commentSection"></div>
+</body>
+</html>

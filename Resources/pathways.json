@@ -1,0 +1,15 @@
+[
+    {
+        "name": "Economics",
+        "reqIDS": ["ECON-1200"],
+        "IDS": [
+            "ECON-2010", "ECON-2020", "ECON-2100", "ECON-4010", "ECON-4110", "ECON-4130", "ECON-4150", "ECON-4160", "ECON-4170", "ECON-4180", "ECON-4190", "ECON-4200", "ECON-4230", "ECON-4240", "ECON-4250", "ECON-4260", "ECON-4270", "ECON-4280", "ECON-4290", "ECON-4310", "ECON-4320", "ECON-4330", "ECON-4340", "ECON-4350", "ECON-4360", "ECON-4380", "ECON-4570", "ECON-4580", "ECON-4590", "ECON-4960"
+        ],
+        "credits": 12
+    },
+    {
+        "name": "Cognitive Science",
+        "reqIDS": ["COGS-2120"],
+        "IDS": ["INQR-1140","INQR-1235", "COGS-2340", "PSYC-4220","PSYC-4330","COGS-4340","PSYC-4360","PSYC-4370","COGS-4410","PSYC-4410","COGS-4420","COGS-4430","PSYC-4430","PSYC-4440","PSYC-4510","COGS-4560","PSYC-4600","PSYC-4610","COGS-4640","PSYC-4700","COGS-4780","COGS-4880"]
+    }
+]

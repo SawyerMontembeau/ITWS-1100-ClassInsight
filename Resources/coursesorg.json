@@ -1,0 +1,18 @@
+{
+    "courseItems": [
+        {
+            "title": "CSCI-1200",
+            "name": "Data Structures",
+            "link": "https://example.com/datastructures",
+            "subtitle": "Learn efficient data management",
+            "major": "CSCI"
+        },
+        {
+            "title": "ITWS-1100",
+            "name": "Introduction to ITWS",
+            "link": "https://example.com/itwsintro",
+            "subtitle": "Introduction to Web Science",
+            "major": "ITWS"
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+body {
+  background-color: #223C5F;
+}
+.flex-container {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  flex-wrap: nowrap;
+  background-color: #223C5F;
+  flex-direction: row;
+}
+
+.spacing{
+  margin: 30px;
+}
+
+.left{
+  flex: 1; /* Each container takes up an equal portion */
+  display: flex; /* If needed, for content inside the boxes */
+  align-items: center; /* Center content vertically */
+  justify-content: center; /* Center content horizontally */
+  flex-direction: column;
+  flex-wrap: nowrap;
+}
+
+.logo {
+  max-width: 40%; /* The logo will never be wider than 50% of its container */
+  height: auto; /* Maintain the aspect ratio */
+  object-fit: contain; 
+}
+
+.right {
+  flex: 1; /* Each container takes up an equal portion */
+  display: flex; /* If needed, for content inside the boxes */
+  align-items: center; /* Center content vertically */
+  justify-content: center; /* Center content horizontally */
+  background-color: #223C5F;
+  flex-direction: column;
+  flex-wrap: nowrap;
+}
+
+.subtitle{
+  font-size: 40px;
+  text-align: center;
+  color: #FD8C3E;
+}
+
+form label {
+  display: block;
+  margin: 3%;
+  color: #FD8C3E;
+  text-align: center;
+  font-size: x-large;
+}
+
+form input[type="text"] {
+  width: 300px;
+  padding: 4%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form select {
+  width: 320px;
+  padding: 4%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#submit-button{
+  text-align: center;
+  margin-top: 15px;
+}
+

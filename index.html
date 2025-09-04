@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class InSight</title>
+    <link rel="stylesheet" href="Resources/styles.css">
+    <script>
+        // JavaScript to handle the form submission and redirect
+        function handleSearch(event) {
+            event.preventDefault(); // Prevent default form submission
+            const query = document.getElementById('course-search').value;
+            const major = document.getElementById('major').value;
+            // Redirect to search/index.html with query parameters
+            window.location.href = `Search/index.html?query=${encodeURIComponent(query)}&major=${encodeURIComponent(major)}`;
+        }
+    </script>
+</head>
+<body>
+
+    <div class="flex-container">
+        <div class="left">
+            <img src="Resources/ClassInsight.jpg" alt="Class InSight Logo" class="logo">
+            <p class="subtitle">ClassInsight</p>
+        </div>
+        <div class="right">
+            <div class="spacing">
+                <div class="subtitle">Get honest course information</div>
+                <div class="subtitle">from your peers at RPI!</div>
+            </div>
+            <div class="spacing">
+            <form onsubmit="handleSearch(event)">
+                <label for="course-search">Enter Name or Subject code</label>
+                <input type="text" id="course-search" placeholder="Search for a specific course">
+                <label for="major">Major</label>
+                <select id="major">
+                    <option value="">All Majors</option>
+                    <option value="CSCI">CSCI</option>
+                    <option value="ITWS">ITWS</option>
+                    <option value="MATH">MATH</option>
+
+                </select>
+                <div id="submit-button">
+                    <button type="submit">Search</button>
+                </div>
+            </form>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>

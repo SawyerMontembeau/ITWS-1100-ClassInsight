@@ -1,0 +1,152 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+h1{
+  color: #FD8C3E;
+}
+
+h2{
+  color:#FD8C3E;
+}
+
+#CourseContent{
+ margin:25px;
+}
+
+header {
+  background-color: #223C5F;
+  padding: 15px 20px; 
+  display: flex;
+  width: 100vw;
+}
+
+.headerLogo {
+  width: 70px; 
+  height: auto;
+  margin-right: 20px; 
+}
+
+.bookmark{
+margin: 2%;
+size: xx-large;
+text-transform: uppercase;
+font-weight:bold;
+}
+
+a:link{
+color:#223C5F;
+}
+
+.bookmark a:link{
+color:white;
+}
+
+.bookmark a:visited{
+color:white;
+}
+
+a:visited{
+color:#223C5F;
+}
+
+.headerLeft{
+display: flex;
+align-items: center;
+flex-wrap: nowrap;
+width: 21%;
+}
+
+.headerSearch{
+display: flex;
+flex-wrap: nowrap;
+align-items: right;
+}
+
+.flex-container {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    flex-wrap: nowrap;
+    background-color: #223C5F;
+    flex-direction: column;
+  }
+.course {
+    background-color: #FA9E64;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 50%;
+    border-width: 5px;
+}
+
+.left{
+    flex: 1; /* Each container takes up an equal portion */
+    display: flex; /* If needed, for content inside the boxes */
+    justify-content: left; /* Center content horizontally */
+    flex-direction: column;
+    flex-wrap: nowrap;
+    background-color: green;
+  }
+  
+  .right {
+    flex: 1; /* Each container takes up an equal portion */
+    display: flex; /* If needed, for content inside the boxes */
+    justify-content: left; /* Center content horizontally */
+    flex-direction: column;
+    flex-wrap: nowrap;
+  }
+
+  form label {
+    display: block;
+    margin: 3%;
+    color: #FD8C3E;
+    text-align: center;
+    font-size: x-large;
+  }
+  
+  form input[type="text"] {
+    width: 350px;
+    padding: 2%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 2%;
+  }
+  
+  form select {
+    width: 250px;
+    padding: 2%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 2%;
+  }
+
+  #submission{
+    margin: 2%;
+  }
+
+  .section { 
+    list-style: none;
+    display:flex;
+    /*border:2px black solid;*/
+    width:95%;
+    flex-wrap: wrap;
+  }
+  .section li{
+    width:200px;
+    border: 1px gray solid;
+    padding:10px;
+    flex:1;
+  }
+
+  .commentBox{
+    display:flex;
+    background-color: #ccc;
+    padding: 2%;
+    justify-content: space-between;
+    border: 2px solid #333;
+    border-radius: 5px;
+    
+  }
